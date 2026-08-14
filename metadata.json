@@ -1,0 +1,6 @@
+{
+  "name": "WageLenSG",
+  "description": "Singapore statutory wage benchmarking and macroeconomic intelligence platform for job seekers and employers, featuring MOM occupational wage percentiles, statutory wage floors (LQS & PWM), CPF calculators, IRAS tax breakdown, and live SingStat TableBuilder API integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
